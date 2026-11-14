@@ -1,0 +1,50 @@
+Dec 16 08:01:12 ubuntu-srv systemd-logind[812]: New session 14 of user lorie.
+Dec 16 08:02:05 ubuntu-srv sshd[2104]: Accepted publickey for lorie from 192.168.1.15 port 51422 ssh2: ED25519 SHA256:x9K2mP8vQ1
+Dec 16 08:05:01 ubuntu-srv CRON[2130]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 16 08:05:02 ubuntu-srv CRON[2130]: pam_unix(cron:session): session closed for user root
+Dec 16 08:11:19 ubuntu-srv sshd[2188]: Failed password for invalid user admin from 185.220.101.42 port 40112 ssh2
+Dec 16 08:11:21 ubuntu-srv sshd[2188]: Failed password for invalid user admin from 185.220.101.42 port 40114 ssh2
+Dec 16 08:11:23 ubuntu-srv sshd[2190]: Failed password for root from 185.220.101.42 port 40118 ssh2
+Dec 16 08:11:25 ubuntu-srv sshd[2190]: Failed password for root from 185.220.101.42 port 40120 ssh2
+Dec 16 08:11:27 ubuntu-srv sshd[2192]: Failed password for root from 185.220.101.42 port 40125 ssh2
+Dec 16 08:11:29 ubuntu-srv sshd[2192]: Failed password for invalid user ubuntu from 185.220.101.42 port 40130 ssh2
+Dec 16 08:11:31 ubuntu-srv sshd[2195]: Failed password for invalid user postgres from 185.220.101.42 port 40133 ssh2
+Dec 16 08:11:33 ubuntu-srv sshd[2195]: Failed password for invalid user deploy from 185.220.101.42 port 40140 ssh2
+Dec 16 08:11:35 ubuntu-srv sshd[2198]: Failed password for root from 185.220.101.42 port 40142 ssh2
+Dec 16 08:11:37 ubuntu-srv sshd[2198]: Failed password for root from 185.220.101.42 port 40149 ssh2
+Dec 16 08:11:39 ubuntu-srv sshd[2201]: Failed password for invalid user test from 185.220.101.42 port 40155 ssh2
+Dec 16 08:11:41 ubuntu-srv sshd[2201]: Failed password for invalid user guest from 185.220.101.42 port 40161 ssh2
+Dec 16 08:11:43 ubuntu-srv sshd[2204]: Failed password for root from 185.220.101.42 port 40168 ssh2
+Dec 16 08:11:45 ubuntu-srv sshd[2204]: Failed password for root from 185.220.101.42 port 40170 ssh2
+Dec 16 08:11:47 ubuntu-srv sshd[2207]: Failed password for invalid user oracle from 185.220.101.42 port 40174 ssh2
+Dec 16 08:11:49 ubuntu-srv sshd[2207]: Failed password for root from 185.220.101.42 port 40179 ssh2
+Dec 16 08:12:00 ubuntu-srv sshd[2207]: Disconnecting authenticating user root 185.220.101.42 port 40179: Too many authentication failures [preauth]
+Dec 16 08:30:10 ubuntu-srv sshd[2250]: Accepted publickey for deploy from 10.0.0.24 port 39810 ssh2: RSA SHA256:p4L9nB2wR7
+Dec 16 08:45:12 ubuntu-srv sudo:    lorie : TTY=pts/0 ; PWD=/home/lorie ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 16 09:02:14 ubuntu-srv sshd[2310]: Failed password for invalid user git from 91.134.12.88 port 55201 ssh2
+Dec 16 09:02:19 ubuntu-srv sshd[2310]: Failed password for invalid user git from 91.134.12.88 port 55205 ssh2
+Dec 16 09:15:01 ubuntu-srv CRON[2340]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 16 09:15:02 ubuntu-srv CRON[2340]: pam_unix(cron:session): session closed for user root
+Dec 16 09:40:01 ubuntu-srv sshd[2410]: Failed password for invalid user backup from 45.33.32.156 port 33101 ssh2
+Dec 16 09:40:04 ubuntu-srv sshd[2410]: Failed password for invalid user www-data from 45.33.32.156 port 33104 ssh2
+Dec 16 09:40:07 ubuntu-srv sshd[2412]: Failed password for root from 45.33.32.156 port 33109 ssh2
+Dec 16 09:40:10 ubuntu-srv sshd[2412]: Failed password for invalid user support from 45.33.32.156 port 33115 ssh2
+Dec 16 09:40:13 ubuntu-srv sshd[2415]: Failed password for invalid user jenkins from 45.33.32.156 port 33119 ssh2
+Dec 16 09:40:16 ubuntu-srv sshd[2415]: Failed password for root from 45.33.32.156 port 33122 ssh2
+Dec 16 09:40:19 ubuntu-srv sshd[2418]: Failed password for invalid user docker from 45.33.32.156 port 33128 ssh2
+Dec 16 09:40:20 ubuntu-srv sshd[2418]: Connection closed by authenticating user docker 45.33.32.156 port 33128 [preauth]
+Dec 16 10:00:05 ubuntu-srv systemd[1]: Starting Daily apt download activities...
+Dec 16 10:00:08 ubuntu-srv systemd[1]: Finished Daily apt download activities.
+Dec 16 10:12:44 ubuntu-srv sshd[2502]: Accepted password for lorie from 192.168.1.15 port 52900 ssh2
+Dec 16 10:15:30 ubuntu-srv sshd[2515]: pam_unix(sshd:session): session opened for user lorie(uid=1000) by (uid=0)
+Dec 16 10:30:00 ubuntu-srv CRON[2540]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 16 10:30:01 ubuntu-srv CRON[2540]: pam_unix(cron:session): session closed for user root
+Dec 16 10:45:11 ubuntu-srv sshd[2590]: Received disconnect from 10.0.0.24 port 39810:11: disconnected by user
+Dec 16 10:45:11 ubuntu-srv sshd[2590]: pam_unix(sshd:session): session closed for user deploy
+Dec 16 11:00:01 ubuntu-srv CRON[2610]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 16 11:00:02 ubuntu-srv CRON[2610]: pam_unix(cron:session): session closed for user root
+Dec 16 11:10:22 ubuntu-srv sshd[2640]: Server listening on 0.0.0.0 port 22.
+Dec 16 11:10:22 ubuntu-srv sshd[2640]: Server listening on :: port 22.
+Dec 16 11:20:09 ubuntu-srv systemd-logind[812]: Session 14 logged out. Waiting for processes to exit.
+Dec 16 11:25:00 ubuntu-srv kernel: [14205.112041] audit: type=1400 apparmor="STATUS" operation="profile_load"
+Dec 16 11:30:00 ubuntu-srv sshd[2701]: Accepted publickey for lorie from 192.168.1.15 port 53104 ssh2: ED25519 SHA256:x9K2mP8vQ1
