@@ -1,0 +1,1 @@
+- `2026-11-16` : test: validation des cas limites et gestion des erreurs
