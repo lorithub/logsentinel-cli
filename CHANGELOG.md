@@ -1,2 +1,3 @@
 - `2026-11-16` : test: validation des cas limites et gestion des erreurs
 - `2026-11-16` : changement: ajustement de la validation des entrées
+- `2026-11-16` : test: validation des cas limites et gestion des erreurs
