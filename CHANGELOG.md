@@ -6,3 +6,4 @@
 - `2026-11-17` : feat: intégration des composants d'interface utilisateur
 - `2026-11-17` : style: harmonisation des couleurs et de la typographie
 - `2026-11-17` : style: harmonisation des couleurs et de la typographie
+- `2026-11-17` : style: harmonisation des couleurs et de la typographie
