@@ -9,3 +9,4 @@
 - `2026-11-17` : style: harmonisation des couleurs et de la typographie
 - `2026-11-18` : changement: optimisation de la logique métier et du routage
 - `2026-11-18` : test: validation des cas limites et gestion des erreurs
+- `2026-11-18` : style: amélioration de la mise en page et du rendu responsive
