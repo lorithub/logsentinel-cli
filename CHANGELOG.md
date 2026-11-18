@@ -7,3 +7,4 @@
 - `2026-11-17` : style: harmonisation des couleurs et de la typographie
 - `2026-11-17` : style: harmonisation des couleurs et de la typographie
 - `2026-11-17` : style: harmonisation des couleurs et de la typographie
+- `2026-11-18` : changement: optimisation de la logique métier et du routage
