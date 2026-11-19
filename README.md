@@ -24,3 +24,5 @@ logsentinel-cli/
 │   └── sample_auth.log  # Jeu d'essai réaliste (trafic légitime + 2 attaques simulées)
 └── tests/
     └── test_sentinel.py # Tests unitaires automatisés avec pytest
+### Seuils de détection
+- Validation des niveaux LOW, MEDIUM et CRITICAL sur sample_auth.log.
