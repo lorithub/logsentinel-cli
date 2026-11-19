@@ -11,3 +11,4 @@
 - `2026-11-18` : test: validation des cas limites et gestion des erreurs
 - `2026-11-18` : style: amélioration de la mise en page et du rendu responsive
 - `2026-11-19` : documentss: ajout des notes d'architecture et d'installation
+- `2026-11-19` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
