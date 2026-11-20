@@ -13,3 +13,4 @@
 - `2026-11-19` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-19` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-11-20` : feat: intégration des composants d'interface utilisateur
+- `2026-11-20` : changement: ajustement de la validation des entrées
