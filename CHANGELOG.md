@@ -14,3 +14,4 @@
 - `2026-11-19` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-11-20` : feat: intégration des composants d'interface utilisateur
 - `2026-11-20` : changement: ajustement de la validation des entrées
+- `2026-11-20` : documentss: mise à jour de la documentation technique et du README
