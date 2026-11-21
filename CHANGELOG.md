@@ -17,3 +17,4 @@
 - `2026-11-20` : documentss: mise à jour de la documentation technique et du README
 - `2026-11-20` : changement: nettoyage du code et découpage des fonctions
 - `2026-11-20` : style: amélioration de la mise en page et du rendu responsive
+- `2026-11-21` : changement: nettoyage du code et découpage des fonctions
