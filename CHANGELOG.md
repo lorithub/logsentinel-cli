@@ -21,3 +21,4 @@
 - `2026-11-21` : changement: optimisation de la logique métier et du routage
 - `2026-11-22` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-11-22` : documentss: mise à jour de la documentation technique et du README
+- `2026-11-22` : documentss: mise à jour de la documentation technique et du README
