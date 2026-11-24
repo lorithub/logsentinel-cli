@@ -30,3 +30,4 @@
 - `2026-11-23` : test: validation des cas limites et gestion des erreurs
 - `2026-11-23` : changement: ajustement de la validation des entrées
 - `2026-11-24` : test: validation des cas limites et gestion des erreurs
+- `2026-11-24` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
