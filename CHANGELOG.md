@@ -33,3 +33,4 @@
 - `2026-11-24` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-11-25` : style: harmonisation des couleurs et de la typographie
 - `2026-11-25` : feat: intégration des composants d'interface utilisateur
+- `2026-11-26` : test: ajout et vérification des scénarios de test
