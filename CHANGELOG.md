@@ -36,3 +36,4 @@
 - `2026-11-26` : test: ajout et vérification des scénarios de test
 - `2026-11-26` : style: harmonisation des couleurs et de la typographie
 - `2026-11-26` : documentss: ajout des notes d'architecture et d'installation
+- `2026-11-27` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
