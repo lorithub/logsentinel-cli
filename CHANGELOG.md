@@ -38,3 +38,4 @@
 - `2026-11-26` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-27` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-11-27` : test: validation des cas limites et gestion des erreurs
+- `2026-11-27` : changement: nettoyage du code et découpage des fonctions
