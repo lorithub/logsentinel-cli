@@ -41,3 +41,4 @@
 - `2026-11-27` : changement: nettoyage du code et découpage des fonctions
 - `2026-11-27` : documentss: ajout des notes d'architecture et d'installation
 - `2026-11-28` : changement: nettoyage du code et découpage des fonctions
+- `2026-11-28` : changement: ajustement de la validation des entrées
