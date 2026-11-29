@@ -45,3 +45,4 @@
 - `2026-11-28` : style: amélioration de la mise en page et du rendu responsive
 - `2026-11-28` : feat: intégration des composants d'interface utilisateur
 - `2026-11-28` : test: validation des cas limites et gestion des erreurs
+- `2026-11-29` : style: harmonisation des couleurs et de la typographie
