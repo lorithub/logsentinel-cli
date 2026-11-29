@@ -49,3 +49,4 @@
 - `2026-11-29` : feat: intégration des composants d'interface utilisateur
 - `2026-11-29` : style: harmonisation des couleurs et de la typographie
 - `2026-11-29` : documentss: mise à jour de la documentation technique et du README
+- `2026-11-29` : feat: amélioration de la structure des données et des modèles
