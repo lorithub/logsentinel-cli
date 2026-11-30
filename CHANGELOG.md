@@ -53,3 +53,4 @@
 - `2026-11-30` : changement: ajustement de la validation des entrées
 - `2026-11-30` : test: ajout et vérification des scénarios de test
 - `2026-11-30` : style: harmonisation des couleurs et de la typographie
+- `2026-11-30` : feat: intégration des composants d'interface utilisateur
