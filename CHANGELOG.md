@@ -51,3 +51,4 @@
 - `2026-11-29` : documentss: mise à jour de la documentation technique et du README
 - `2026-11-29` : feat: amélioration de la structure des données et des modèles
 - `2026-11-30` : changement: ajustement de la validation des entrées
+- `2026-11-30` : test: ajout et vérification des scénarios de test
