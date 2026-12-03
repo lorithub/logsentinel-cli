@@ -56,3 +56,4 @@
 - `2026-11-30` : feat: intégration des composants d'interface utilisateur
 - `2026-12-03` : test: ajout et vérification des scénarios de test
 - `2026-12-03` : changement: ajustement de la validation des entrées
+- `2026-12-03` : feat: intégration des composants d'interface utilisateur
