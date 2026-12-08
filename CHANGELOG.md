@@ -60,3 +60,4 @@
 - `2026-12-07` : style: amélioration de la mise en page et du rendu responsive
 - `2026-12-07` : test: ajout et vérification des scénarios de test
 - `2026-12-08` : style: amélioration de la mise en page et du rendu responsive
+- `2026-12-08` : style: amélioration de la mise en page et du rendu responsive
