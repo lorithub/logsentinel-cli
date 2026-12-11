@@ -62,3 +62,4 @@
 - `2026-12-08` : style: amélioration de la mise en page et du rendu responsive
 - `2026-12-08` : style: amélioration de la mise en page et du rendu responsive
 - `2026-12-08` : feat: amélioration de la structure des données et des modèles
+- `2026-12-11` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
