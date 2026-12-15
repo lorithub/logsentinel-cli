@@ -73,3 +73,4 @@
 - `2026-12-14` : changement: ajustement de la validation des entrées
 - `2026-12-15` : feat: intégration des composants d'interface utilisateur
 - `2026-12-15` : style: amélioration de la mise en page et du rendu responsive
+- `2026-12-15` : documentss: ajout des notes d'architecture et d'installation
