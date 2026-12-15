@@ -72,3 +72,4 @@
 - `2026-12-14` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-12-14` : changement: ajustement de la validation des entrées
 - `2026-12-15` : feat: intégration des composants d'interface utilisateur
+- `2026-12-15` : style: amélioration de la mise en page et du rendu responsive
